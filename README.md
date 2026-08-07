@@ -34,7 +34,7 @@ The system provides an easy way to:
 
 > Main dashboard showing inventory overview.
 
-![Dashboard](screenshots/dashboard-desktop.png)
+![Dashboard](screenshots/Desktop-home.png)
 
 ---
 
@@ -42,7 +42,7 @@ The system provides an easy way to:
 
 > View, search, edit and manage all inventory items.
 
-![Inventory](screenshots/inventory-desktop.png)
+![Inventory](screenshots/Desktop-update.png)
 
 ---
 
@@ -50,7 +50,7 @@ The system provides an easy way to:
 
 > Quickly add new products with warehouse information.
 
-![Add Item](screenshots/add-item-desktop.png)
+![Add Item](screenshots/Desktop-add.png)
 
 ---
 
@@ -58,7 +58,31 @@ The system provides an easy way to:
 
 > Create and view inventory receipts.
 
-![Receipts](screenshots/receipt-desktop.png)
+![Receipts](screenshots/Desktop-recipt.png)
+
+---
+
+## 🗑️ Delete Item
+
+> Quickly delete Items form the storage.
+
+![Receipts](screenshots/Desktop-recipt.png)
+
+---
+
+## 🧾 Adding Receipts System
+
+> Add your credit or debit receipts.
+
+![Receipts](screenshots/Desktop-add-recipt.png)
+
+---
+
+## 🧾 Create PDF 
+
+> Crete pdf of the storage to share hard copy
+
+![Receipts](screenshots/Recipt-PDF.png)
 
 ---
 
@@ -66,7 +90,7 @@ The system provides an easy way to:
 
 > Secure authentication system.
 
-![Login](screenshots/login-desktop.png)
+![Login](screenshots/login.png)
 
 ---
 
@@ -76,11 +100,15 @@ The entire application is fully responsive.
 
 | Dashboard | Inventory |
 |-----------|-----------|
-| ![](screenshots/mobile-dashboard.png) | ![](screenshots/mobile-inventory.png) |
+| ![](screenshots/Mobile-home.png) | ![](screenshots/Mobile-update.png) |
 
 | Add Item | Receipts |
 |----------|----------|
-| ![](screenshots/mobile-add-item.png) | ![](screenshots/mobile-receipt.png) |
+| ![](screenshots/Mobile-add.png) | ![](screenshots/Mobile-receipt.png) |
+
+| Add Receipts |
+|----------|
+| ![](screenshots/Mobile-add-recipt.png) |
 
 ---
 
@@ -123,13 +151,3 @@ The entire application is fully responsive.
 # 👨‍💻 Developer
 
 **Joyjeet Roy**
-
-Frontend & Backend Developer
-
-- 🌐 HTML
-- 🎨 CSS
-- ⚡ JavaScript
-- 🐘 PHP
-- 🗄️ MySQL
-
-GitHub: https://github.com/JoyjeetR
