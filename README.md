@@ -5,7 +5,6 @@
 A modern and responsive **Inventory & Stock Management System** built with **PHP, MySQL, JavaScript, HTML, and CSS**. Designed to help businesses efficiently manage inventory, warehouse storage, and stock movement through a clean and intuitive interface.
 
 <!-- Replace with a GIF or Hero Screenshot -->
-![Hero Banner](screenshots/hero-banner.png)
 
 ⭐ If you like this project, consider giving it a star!
 
@@ -34,7 +33,7 @@ The system provides an easy way to:
 
 > Main dashboard showing inventory overview.
 
-![Dashboard](screenshots/Desktop-home.png)
+![Dashboard](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-home.png)
 
 ---
 
@@ -42,7 +41,7 @@ The system provides an easy way to:
 
 > View, search, edit and manage all inventory items.
 
-![Inventory](screenshots/Desktop-update.png)
+![Inventory](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-Update.png)
 
 ---
 
@@ -50,7 +49,7 @@ The system provides an easy way to:
 
 > Quickly add new products with warehouse information.
 
-![Add Item](screenshots/Desktop-add.png)
+![Add Item](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-add.png)
 
 ---
 
@@ -58,7 +57,7 @@ The system provides an easy way to:
 
 > Create and view inventory receipts.
 
-![Receipts](screenshots/Desktop-recipt.png)
+![Receipts](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-recipt.png)
 
 ---
 
@@ -66,7 +65,7 @@ The system provides an easy way to:
 
 > Quickly delete Items form the storage.
 
-![Receipts](screenshots/Desktop-recipt.png)
+![Receipts](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-delete.png)
 
 ---
 
@@ -74,7 +73,7 @@ The system provides an easy way to:
 
 > Add your credit or debit receipts.
 
-![Receipts](screenshots/Desktop-add-recipt.png)
+![Receipts](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-add-recipt.png)
 
 ---
 
@@ -82,7 +81,7 @@ The system provides an easy way to:
 
 > Crete pdf of the storage to share hard copy
 
-![Receipts](screenshots/Recipt-PDF.png)
+![Receipts](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Recipt-PDF.png)
 
 ---
 
@@ -90,7 +89,7 @@ The system provides an easy way to:
 
 > Secure authentication system.
 
-![Login](screenshots/login.png)
+![Login](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Login.png)
 
 ---
 
@@ -100,15 +99,12 @@ The entire application is fully responsive.
 
 | Dashboard | Inventory |
 |-----------|-----------|
-| ![](screenshots/Mobile-home.png) | ![](screenshots/Mobile-update.png) |
+| ![](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Mobile-home.png) | ![](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Mobile-update.png) |
 
 | Add Item | Receipts |
 |----------|----------|
-| ![](screenshots/Mobile-add.png) | ![](screenshots/Mobile-receipt.png) |
+| ![](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Mobile-Add.png) | ![](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Mobile-Recipt.png) |
 
-| Add Receipts |
-|----------|
-| ![](screenshots/Mobile-add-recipt.png) |
 
 ---
 
@@ -134,17 +130,8 @@ The entire application is fully responsive.
 
 </p>
 
----
 
-# 📂 Gallery
 
-<!-- Replace these with your actual screenshots -->
-
-| | |
-|---|---|
-| ![](screenshots/gallery1.png) | ![](screenshots/gallery2.png) |
-| ![](screenshots/gallery3.png) | ![](screenshots/gallery4.png) |
-| ![](screenshots/gallery5.png) | ![](screenshots/gallery6.png) |
 
 ---
 
