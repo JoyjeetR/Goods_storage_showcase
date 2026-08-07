@@ -2,393 +2,134 @@
 
 # 📦 Goods Storage Management System
 
-A modern, responsive **Inventory & Stock Management System** built with **PHP, MySQL, JavaScript, HTML, and CSS**. The application helps businesses efficiently manage inventory, track stock movement, generate receipts, and monitor warehouse storage through an intuitive web interface.
+A modern and responsive **Inventory & Stock Management System** built with **PHP, MySQL, JavaScript, HTML, and CSS**. Designed to help businesses efficiently manage inventory, warehouse storage, and stock movement through a clean and intuitive interface.
 
-![PHP](https://img.shields.io/badge/PHP-8.x-777BB4?style=for-the-badge&logo=php)
-![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-F7DF1E?style=for-the-badge&logo=javascript)
-![Responsive](https://img.shields.io/badge/Responsive-Yes-success?style=for-the-badge)
-![PWA](https://img.shields.io/badge/PWA-Supported-blue?style=for-the-badge)
+<!-- Replace with a GIF or Hero Screenshot -->
+![Hero Banner](screenshots/hero-banner.png)
+
+⭐ If you like this project, consider giving it a star!
 
 </div>
 
 ---
 
-# 📖 Overview
+# ✨ About the Project
 
-Goods Storage Management System is a lightweight yet powerful web application designed for businesses to organize and manage inventory efficiently.
+Goods Storage Management System is a full-stack web application developed to simplify inventory management for small businesses and warehouses.
 
-The application provides an easy-to-use interface for:
+The system provides an easy way to:
 
-- Managing stock inventory
-- Creating receipts
-- Tracking goods movement
-- Organizing warehouse locations
-- Monitoring stock quantities
-- User authentication
-- Progressive Web App (PWA) support
-
-The project focuses on **simplicity, speed, and responsive design**, making it suitable for both desktop and mobile devices.
+- 📦 Manage inventory
+- 🧾 Generate and manage receipts
+- 📍 Organize warehouse locations
+- 📊 Monitor stock quantities
+- 👤 Secure user authentication
+- 📱 Work seamlessly on desktop and mobile devices
 
 ---
 
-# ✨ Features
+# 🖼️ Project Preview
+
+## 🏠 Dashboard
+
+> Main dashboard showing inventory overview.
+
+![Dashboard](screenshots/dashboard-desktop.png)
+
+---
 
 ## 📦 Inventory Management
 
-- Add new inventory items
-- Update item details
-- Delete inventory items
-- Search inventory instantly
-- Warehouse location support
-- Stock quantity management
-- Low stock indication
+> View, search, edit and manage all inventory items.
+
+![Inventory](screenshots/inventory-desktop.png)
+
+---
+
+## ➕ Add New Item
+
+> Quickly add new products with warehouse information.
+
+![Add Item](screenshots/add-item-desktop.png)
 
 ---
 
 ## 🧾 Receipt Management
 
-- Create stock receipts
-- View receipt history
-- Print receipts
-- Track incoming/outgoing inventory
-- Receipt notes
+> Create and view inventory receipts.
+
+![Receipts](screenshots/receipt-desktop.png)
 
 ---
 
-## 👤 User Authentication
+## 🔐 Login Screen
 
-- Secure Login
-- Session Management
-- Remember Me functionality
-- User-specific inventory
+> Secure authentication system.
 
----
-
-## 📱 Progressive Web App
-
-- Installable on mobile
-- Works like a native application
-- Fast loading
-- Offline resource caching
+![Login](screenshots/login-desktop.png)
 
 ---
 
-## 🎨 Responsive Design
+# 📱 Mobile Experience
 
-Optimized for
+The entire application is fully responsive.
 
-- Desktop
-- Laptop
-- Tablet
-- Mobile
+| Dashboard | Inventory |
+|-----------|-----------|
+| ![](screenshots/mobile-dashboard.png) | ![](screenshots/mobile-inventory.png) |
 
----
-
-# 🖥️ Screenshots
-
-> Replace the placeholder images with your actual screenshots.
+| Add Item | Receipts |
+|----------|----------|
+| ![](screenshots/mobile-add-item.png) | ![](screenshots/mobile-receipt.png) |
 
 ---
 
-## Desktop
+# 🚀 Features
 
-### 🏠 Home Dashboard
-
-![Desktop Dashboard](screenshots/desktop-dashboard.png)
-
-**Placeholder**
-
-```
-screenshots/
-└── desktop-dashboard.png
-```
-
----
-
-### 📦 Inventory Page
-
-![Desktop Inventory](screenshots/desktop-inventory.png)
-
-**Placeholder**
-
-```
-screenshots/
-└── desktop-inventory.png
-```
+- ✅ Responsive UI
+- ✅ Inventory Management
+- ✅ Warehouse Management
+- ✅ Receipt Generation
+- ✅ Search Functionality
+- ✅ User Authentication
+- ✅ Progressive Web App (PWA)
+- ✅ Secure PHP Backend
+- ✅ MySQL Database
 
 ---
 
-### ➕ Add Item Page
+# 🛠️ Built With
 
-![Desktop Add Item](screenshots/desktop-add-item.png)
+<p align="left">
 
-**Placeholder**
+<img src="https://skillicons.dev/icons?i=php,mysql,html,css,js,vscode,git,github"/>
 
-```
-screenshots/
-└── desktop-add-item.png
-```
+</p>
 
 ---
 
-### 🧾 Receipt Page
+# 📂 Gallery
 
-![Desktop Receipt](screenshots/desktop-receipt.png)
+<!-- Replace these with your actual screenshots -->
 
-**Placeholder**
-
-```
-screenshots/
-└── desktop-receipt.png
-```
-
----
-
-### 👤 Login Page
-
-![Desktop Login](screenshots/desktop-login.png)
-
-**Placeholder**
-
-```
-screenshots/
-└── desktop-login.png
-```
+| | |
+|---|---|
+| ![](screenshots/gallery1.png) | ![](screenshots/gallery2.png) |
+| ![](screenshots/gallery3.png) | ![](screenshots/gallery4.png) |
+| ![](screenshots/gallery5.png) | ![](screenshots/gallery6.png) |
 
 ---
 
-# 📱 Mobile Screenshots
-
-### 🏠 Mobile Dashboard
-
-![Mobile Dashboard](screenshots/mobile-dashboard.png)
-
-**Placeholder**
-
-```
-screenshots/
-└── mobile-dashboard.png
-```
-
----
-
-### 📦 Mobile Inventory
-
-![Mobile Inventory](screenshots/mobile-inventory.png)
-
-**Placeholder**
-
-```
-screenshots/
-└── mobile-inventory.png
-```
-
----
-
-### ➕ Mobile Add Item
-
-![Mobile Add Item](screenshots/mobile-add-item.png)
-
-**Placeholder**
-
-```
-screenshots/
-└── mobile-add-item.png
-```
-
----
-
-### 🧾 Mobile Receipt
-
-![Mobile Receipt](screenshots/mobile-receipt.png)
-
-**Placeholder**
-
-```
-screenshots/
-└── mobile-receipt.png
-```
-
----
-
-### 👤 Mobile Login
-
-![Mobile Login](screenshots/mobile-login.png)
-
-**Placeholder**
-
-```
-screenshots/
-└── mobile-login.png
-```
-
----
-
-# 🛠️ Tech Stack
-
-## Frontend
-
-- HTML5
-- CSS3
-- JavaScript (ES6)
-
-## Backend
-
-- PHP
-
-## Database
-
-- MySQL
-
-## Other
-
-- Progressive Web App (PWA)
-- Service Worker
-- Web App Manifest
-
----
-
-# 📂 Project Structure
-
-```
-Goods_Storage/
-
-│
-├── assets/
-│
-├── uploads/
-│
-├── screenshots/
-│   ├── desktop-dashboard.png
-│   ├── desktop-inventory.png
-│   ├── desktop-add-item.png
-│   ├── desktop-receipt.png
-│   ├── desktop-login.png
-│   ├── mobile-dashboard.png
-│   ├── mobile-inventory.png
-│   ├── mobile-add-item.png
-│   ├── mobile-receipt.png
-│   └── mobile-login.png
-│
-├── index.php
-├── receipt.php
-├── add.php
-├── update.php
-├── delete.php
-├── db.php
-├── sw.js
-├── manifest.json
-└── README.md
-```
-
----
-
-# 🚀 Installation
-
-## Clone the repository
-
-```bash
-git clone https://github.com/your-username/Goods_storage.git
-```
-
----
-
-## Import Database
-
-Import
-
-```
-database.sql
-```
-
-into your MySQL server.
-
----
-
-## Configure Database
-
-Edit
-
-```
-db.php
-```
-
-with your database credentials.
-
----
-
-## Run the Project
-
-Use
-
-- XAMPP
-- WAMP
-- Laragon
-- LAMP
-
-Open
-
-```
-http://localhost/Goods_Storage
-```
-
----
-
-# 🔒 Security
-
-- Prepared Statements (PDO)
-- Session Authentication
-- CSRF Protection
-- Secure Cookies
-- User Isolation
-
----
-
-# 📱 Browser Support
-
-- Google Chrome
-- Microsoft Edge
-- Firefox
-- Safari
-
----
-
-# 🎯 Future Improvements
-
-- Barcode Scanner
-- QR Code Support
-- CSV Import
-- Excel Export
-- Analytics Dashboard
-- Multi-user Roles
-- Notifications
-- Dark Mode
-
----
-
-# 🤝 Contributing
-
-Contributions, suggestions, and improvements are welcome.
-
-1. Fork the repository
-2. Create your feature branch
-3. Commit your changes
-4. Push the branch
-5. Open a Pull Request
-
----
-
-# 📄 License
-
-This project is licensed under the MIT License.
-
----
-
-# 👨‍💻 Author
+# 👨‍💻 Developer
 
 **Joyjeet Roy**
 
-- GitHub: https://github.com/JoyjeetR
+Frontend & Backend Developer
 
-If you found this project useful, consider giving it a ⭐ on GitHub!
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- 🐘 PHP
+- 🗄️ MySQL
+
+GitHub: https://github.com/JoyjeetR
