@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📦 Goods Storage Management System
+# Goods Storage Management System
 
 A modern and responsive **Inventory & Stock Management System** built with **PHP, MySQL, JavaScript, HTML, and CSS**. Designed to help businesses efficiently manage inventory, warehouse storage, and stock movement through a clean and intuitive interface.
 
@@ -12,24 +12,24 @@ A modern and responsive **Inventory & Stock Management System** built with **PHP
 
 ---
 
-# ✨ About the Project
+# About the Project
 
 Goods Storage Management System is a full-stack web application developed to simplify inventory management for small businesses and warehouses.
 
 The system provides an easy way to:
 
-- 📦 Manage inventory
-- 🧾 Generate and manage receipts
-- 📍 Organize warehouse locations
-- 📊 Monitor stock quantities
-- 👤 Secure user authentication
-- 📱 Work seamlessly on desktop and mobile devices
+- Manage inventory
+- Generate and manage receipts
+- Organize warehouse locations
+- Monitor stock quantities
+- Secure user authentication
+- Work seamlessly on desktop and mobile devices
 
 ---
 
-# 🖼️ Project Preview
+# Project Preview
 
-## 🏠 Dashboard
+## Dashboard
 
 > Main dashboard showing inventory overview.
 
@@ -37,7 +37,7 @@ The system provides an easy way to:
 
 ---
 
-## 📦 Inventory Management
+## Inventory Management
 
 > View, search, edit and manage all inventory items.
 
@@ -45,7 +45,7 @@ The system provides an easy way to:
 
 ---
 
-## ➕ Add New Item
+## Add New Item
 
 > Quickly add new products with warehouse information.
 
@@ -53,7 +53,7 @@ The system provides an easy way to:
 
 ---
 
-## 🧾 Receipt Management
+## Receipt Management
 
 > Create and view inventory receipts.
 
@@ -61,7 +61,7 @@ The system provides an easy way to:
 
 ---
 
-## 🗑️ Delete Item
+## Delete Item
 
 > Quickly delete Items form the storage.
 
@@ -69,7 +69,7 @@ The system provides an easy way to:
 
 ---
 
-## 🧾 Adding Receipts System
+## Adding Receipts System
 
 > Add your credit or debit receipts.
 
@@ -77,7 +77,7 @@ The system provides an easy way to:
 
 ---
 
-## 🧾 Create PDF 
+## Create PDF 
 
 > Crete pdf of the storage to share hard copy
 
@@ -85,7 +85,7 @@ The system provides an easy way to:
 
 ---
 
-## 🔐 Login Screen
+## Login Screen
 
 > Secure authentication system.
 
@@ -93,7 +93,7 @@ The system provides an easy way to:
 
 ---
 
-# 📱 Mobile Experience
+# Mobile Experience
 
 The entire application is fully responsive.
 
@@ -108,21 +108,21 @@ The entire application is fully responsive.
 
 ---
 
-# 🚀 Features
+# Features
 
-- ✅ Responsive UI
-- ✅ Inventory Management
-- ✅ Warehouse Management
-- ✅ Receipt Generation
-- ✅ Search Functionality
-- ✅ User Authentication
-- ✅ Progressive Web App (PWA)
-- ✅ Secure PHP Backend
-- ✅ MySQL Database
+- Responsive UI
+- Inventory Management
+- Warehouse Management
+- Receipt Generation
+- Search Functionality
+- User Authentication
+- Progressive Web App (PWA)
+- Secure PHP Backend
+- MySQL Database
 
 ---
 
-# 🛠️ Built With
+# Built With
 
 <p align="left">
 
@@ -135,6 +135,6 @@ The entire application is fully responsive.
 
 ---
 
-# 👨‍💻 Developer
+# Developer
 
 **Joyjeet Roy**
