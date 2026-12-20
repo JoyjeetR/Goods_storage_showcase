@@ -4,7 +4,7 @@
 
 A modern and responsive **Inventory & Stock Management System** built with **PHP, MySQL, JavaScript, HTML, and CSS**. Designed to help businesses efficiently manage inventory, warehouse storage, and stock movement through a clean and intuitive interface.
 
-<!-- Replace with a GIF or Hero Screenshot -->
+![Dashboard](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-home.png)
 
 ⭐ If you like this project, consider giving it a star!
 
@@ -31,15 +31,11 @@ The system provides an easy way to:
 
 ## Dashboard
 
-> Main dashboard showing inventory overview.
-
 ![Dashboard](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-home.png)
 
 ---
 
 ## Inventory Management
-
-> View, search, edit and manage all inventory items.
 
 ![Inventory](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-Update.png)
 
@@ -47,15 +43,11 @@ The system provides an easy way to:
 
 ## Add New Item
 
-> Quickly add new products with warehouse information.
-
 ![Add Item](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-add.png)
 
 ---
 
 ## Receipt Management
-
-> Create and view inventory receipts.
 
 ![Receipts](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-recipt.png)
 
@@ -63,15 +55,11 @@ The system provides an easy way to:
 
 ## Delete Item
 
-> Quickly delete Items form the storage.
-
 ![Receipts](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-delete.png)
 
 ---
 
 ## Adding Receipts System
-
-> Add your credit or debit receipts.
 
 ![Receipts](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Desktop-add-recipt.png)
 
@@ -79,15 +67,11 @@ The system provides an easy way to:
 
 ## Create PDF 
 
-> Crete pdf of the storage to share hard copy
-
 ![Receipts](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Recipt-PDF.png)
 
 ---
 
 ## Login Screen
-
-> Secure authentication system.
 
 ![Login](https://github.com/JoyjeetR/Goods_storage_showcase/blob/main/screenshots/Login.png)
 
@@ -95,7 +79,6 @@ The system provides an easy way to:
 
 # Mobile Experience
 
-The entire application is fully responsive.
 
 | Dashboard | Inventory |
 |-----------|-----------|
